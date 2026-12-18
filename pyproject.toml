@@ -1,0 +1,32 @@
+[project]
+name = "ankle-rehab-robot-sim"
+version = "0.1.0"
+description = "Simulation lab for a spherical 3-RRR coaxial parallel robot for ankle rehabilitation in children."
+readme = "README.md"
+authors = [{ name = "Duvan Marrugo" }]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pyqtgraph>=0.13",
+    "pyside6-essentials>=6.6",
+    "pyvista>=0.43",
+    "pyvistaqt>=0.11",
+    "scipy>=1.11",
+]
+
+[project.scripts]
+ankle-sim = "ankle_robot.cli:main"
+ankle-lab = "ankle_robot.lab:main"
+
+[build-system]
+requires = ["uv_build>=0.8,<0.12"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.uv.build-backend]
+module-name = "ankle_robot"

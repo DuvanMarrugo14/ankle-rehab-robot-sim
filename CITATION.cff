@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the thesis it comes from."
+title: "ankle-rehab-robot-sim"
+authors:
+  - family-names: "Marrugo Tobón"
+    given-names: "Duván Andrés"
+license: MIT
+repository-code: "https://github.com/DuvanMarrugo14/ankle-rehab-robot-sim"
+preferred-citation:
+  type: thesis
+  title: "Design, Construction and Implementation in Simulation of a Parallel Spherical 3-RRR Robot for Therapeutic Assistance in the Rehabilitation of Ankle Injuries in Infants with Cerebral Palsy"
+  authors:
+    - family-names: "Marrugo Tobón"
+      given-names: "Duván Andrés"
+    - family-names: "Vitola Palomino"
+      given-names: "Angie Liliana"
+  institution:
+    name: "Universidad Tecnológica de Bolívar"
+    city: "Cartagena"
+    country: "CO"
+  year: 2021
+  url: "https://utb.alma.exlibrisgroup.com/view/delivery/57UTB_INST/1217206930005731"
+references:
+  - type: conference-paper
+    title: "Kinematic and Workspace Analysis of Spherical 3RRR Coaxial Parallel Robot Based on Screw Theory"
+    authors:
+      - family-names: "Marrugo"
+        given-names: "D."
+      - family-names: "Vitola"
+        given-names: "A."
+      - family-names: "Villa"
+        given-names: "J. L."
+      - family-names: "Rodelo"
+        given-names: "M."
+    collection-title: "2020 IX International Congress of Mechatronics Engineering and Automation (CIIMA)"
+    year: 2020
+    doi: "10.1109/CIIMA50553.2020.9290317"
+  - type: conference-paper
+    title: "Design, Assembly and Working Modes of Spherical 3-RRR Coaxial Parallel Robot"
+    authors:
+      - family-names: "Marrugo"
+        given-names: "D."
+      - family-names: "Vitola"
+        given-names: "A."
+      - family-names: "Villa"
+        given-names: "J. L."
+      - family-names: "Rodelo"
+        given-names: "M."
+    collection-title: "2021 IEEE 5th Colombian Conference on Automatic Control (CCAC)"
+    year: 2021
+    doi: "10.1109/CCAC51819.2021.9633325"
+  - type: conference-paper
+    title: "Ergonomic Portable Measuring System Designed to Assist Patients with Metacarpal Injuries"
+    authors:
+      - family-names: "Marrugo-Tobón"
+        given-names: "D."
+      - family-names: "Romero-Mercado"
+        given-names: "C."
+      - family-names: "Mendoza-Vanegas"
+        given-names: "K."
+      - family-names: "Magre-Colorado"
+        given-names: "L."
+      - family-names: "Rios"
+        given-names: "Y. Y."
+    collection-title: "2020 IX International Congress of Mechatronics Engineering and Automation (CIIMA)"
+    year: 2020
+    doi: "10.1109/CIIMA50553.2020.9290299"
